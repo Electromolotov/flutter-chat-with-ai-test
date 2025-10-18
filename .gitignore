@@ -1,0 +1,18 @@
+
+# Flutter & Dart
+**/build/
+.dart_tool/
+.packages
+.pub-cache/
+.idea/
+.vscode/
+.ios/
+.android/
+.macos/
+.windows/
+.linux/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Env files (keep example tracked)
+assets/.env

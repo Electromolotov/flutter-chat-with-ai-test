@@ -1,0 +1,12 @@
+{
+  "name": "Flutter Chat AI",
+  "short_name": "ChatAI",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1976d2",
+  "description": "Chat app menggunakan OpenAI API (versi Web)",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false,
+  "icons": []
+}
